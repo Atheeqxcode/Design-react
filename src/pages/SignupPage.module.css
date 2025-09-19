@@ -1,0 +1,90 @@
+.container {
+  min-height: 100vh;
+  background-color: var(--background-white);
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
+  padding: 60px 30px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 40px;
+  line-height: 1.3;
+}
+
+.form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.radioGroup {
+  margin-bottom: 20px;
+}
+
+.radioLabel {
+  display: block;
+  font-size: 14px;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.radioOptions {
+  display: flex;
+  gap: 24px;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 8px;
+}
+
+.radioInput {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--border-gray);
+  border-radius: 50%;
+  appearance: none;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.radioInput:checked {
+  border-color: var(--primary-purple);
+  background-color: var(--primary-purple);
+}
+
+.radioInput:checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: white;
+}
+
+.radioText {
+  font-size: 16px;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+.buttonContainer {
+  margin-top: auto;
+  padding-top: 20px;
+}
